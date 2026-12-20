@@ -18,4 +18,3 @@ filter by category or country, and find your birthday twins.
 - [Notion guide](https://righteous-tire-dba.notion.site/Who-Shares-Your-Birthday-Famous-Birthday-Twins-Guide-438583a474588031a643fb7668ea4027)
 - [Pinterest boards](https://www.pinterest.com/borntodaytwins/)
 - [Scribd PDF guide](https://www.scribd.com/document/1108027876/Who-Shares-Your-Birthday-Famous-Birthday-Twins-Guide)
-- [Archive.org guide](https://archive.org/details/who-shares-your-birthday-famous-birthday-twins)
